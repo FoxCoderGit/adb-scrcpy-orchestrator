@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="ADB / scrcpy Orchestrator banner" width="100%"></p>
 
+<p align="center">🌐 [English](README.md) · [Русский](README.ru.md)</p>
+
 <h1 align="center">ADB / scrcpy Orchestrator</h1>
 
 <p align="center">Minimal .NET example for auto-reconnecting multi-device wireless ADB sessions and arranging scrcpy mirrors in a grid.</p>
